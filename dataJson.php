@@ -1,13 +1,14 @@
 <?php
 
+//ouvrir une session
 session_start();
 $person=$_SESSION['persons'];
-
+//calculer le nombre de personnes
 $points=0;
 foreach ($person as $p) {
     $points+=$p['points'];
 }
-
+//afficher les données sous forme json 
 $data=[
     "persons" => $person,
     "lignes" => count($person),
@@ -32,6 +33,7 @@ echo $json;
 
 
     <body>
+        <!-- rediriger vers index.php -->
         <button class="btn consoleBtn" onclick="window.location.href='index.php'">return</button>
         </body>
         

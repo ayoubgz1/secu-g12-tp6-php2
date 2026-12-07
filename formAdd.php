@@ -15,6 +15,7 @@
 
     <body>
          <div class="main">
+          <!-- formulaire pour ajouter une personne -->
      <form action="addPerson.php" method="post">
        <div class="inputs">
         <label for="nom">Nom:</label>
@@ -28,7 +29,9 @@
 
         <div class="continer">
         <div class="buttons">
+
           <button class="ajouterBtn btn" >Ajouter</button>
+          <!-- rediriger vers index.php -->
           <button class="supprimerBtn btn" onclick="window.location.href='index.php'">Annuler</button>
         </div>
         </div>

@@ -5,12 +5,12 @@
   
   $persons = $_SESSION['persons'] ;
   
-  
+  //afficher le tableau
   function PrintTable($persons){
    echo  "<tr class='table-header'><th>N</th><th>Nom</th><th>Prenom</th><th>Points</th><th>Select</th></tr>";
    
    if(is_array($persons)){ 
-
+  //parcourir le tableau
    foreach($persons as $key => $value){
     echo "<tr>";
     echo "<td>$key</td>";
@@ -22,7 +22,7 @@
    }
   }
 }
-
+//calculer le total des points
   function totalPoints($persons){
     $total = 0;
    if(is_array($persons)){ 
@@ -32,7 +32,7 @@
     echo $total;
   }
 }
-
+//calculer le nombre des lignes
  function totalligne($persons){
   
    if(is_array($persons)){ 
@@ -46,7 +46,7 @@
 
 
 
-
+//html
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />

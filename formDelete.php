@@ -22,6 +22,7 @@
 
                 <div class="continer">
                     <div class="buttons">
+                        <!-- rediriger vers index.php -->
                         <button class="ajouterBtn btn" onclick="window.location.href='index.php'">Annuler</button>
                         <button class="supprimerBtn btn">Supprimer</button>
                     </div>
