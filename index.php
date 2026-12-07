@@ -3,7 +3,7 @@
   //declaration de tableau persons
   session_start();
   
-  $persons = $_SESSION['persons'] ;
+  $persons = $_SESSION['persons'] ?? [] ;
   
   //afficher le tableau
   function PrintTable($persons){

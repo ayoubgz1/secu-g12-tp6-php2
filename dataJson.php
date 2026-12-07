@@ -2,7 +2,7 @@
 
 //ouvrir une session
 session_start();
-$person=$_SESSION['persons'];
+$person=$_SESSION['persons'] ?? [];
 //calculer le nombre de personnes
 $points=0;
 foreach ($person as $p) {
